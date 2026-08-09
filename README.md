@@ -19,6 +19,13 @@ normality route, and a topology-aware evidence fusion rule.
 > kernels, expert-rule assets, fitted states, datasets, and private split
 > manifests are not included. Consequently, this repository does not by itself
 > reproduce the numerical tables in the manuscript.
+>
+> **Why this is not a full release:** the associated manuscript has not yet
+> been formally published. To protect unpublished research contributions, the
+> exact route kernels and expert assets are temporarily withheld at this stage.
+> The release scope will be reconsidered after publication, subject to a further
+> intellectual-property, dataset-license, and third-party-code review; this is
+> not an advance commitment to disclose every currently withheld asset.
 
 ## Method overview
 
