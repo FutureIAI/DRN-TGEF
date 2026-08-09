@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dual-route-normality"
+version = "0.1.0"
+description = "Paper-aligned contracts and TG-DREF fusion for dual-route normality modelling"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+license = {file = "LICENSE"}
+authors = [
+  {name = "Wenxiang Chu"},
+  {name = "Guangzhu Chen"},
+  {name = "Yongchun Deng"},
+  {name = "Qiangguo Dai"},
+  {name = "Yumao Liu"},
+]
+keywords = [
+  "industrial anomaly detection",
+  "normality modelling",
+  "condition monitoring",
+  "sensor topology",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/FutureIAI/DRN-TGEF"
+Documentation = "https://github.com/FutureIAI/DRN-TGEF#readme"
+Issues = "https://github.com/FutureIAI/DRN-TGEF/issues"
+
+[project.optional-dependencies]
+evaluation = ["scikit-learn>=1.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

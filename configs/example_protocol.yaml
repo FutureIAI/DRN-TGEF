@@ -1,0 +1,15 @@
+protocol_version: 1
+normal_only_fitting: true
+input:
+  representation: stft
+  channels: 3
+  frequency_bins: 64
+  time_frames: 64
+sensor_topology:
+  # Replace with dataset-documented, predeclared group identifiers.
+  group_ids: [0, 0, 1]
+evaluation:
+  unit: sample
+  primary_metric: auc
+  auxiliary_metrics: [aupr, best_f1]
+

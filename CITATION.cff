@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this interface- and fusion-level release, please cite the software. The manuscript citation will be added after publication."
+title: "DRN-TGEF: Dual-Route Normality Modelling and Topology-Gated Evidence Fusion"
+type: software
+version: 0.1.0
+date-released: 2026-08-09
+url: "https://github.com/FutureIAI/DRN-TGEF"
+repository-code: "https://github.com/FutureIAI/DRN-TGEF"
+license: Apache-2.0
+authors:
+  - family-names: Chu
+    given-names: Wenxiang
+  - family-names: Chen
+    given-names: Guangzhu
+  - family-names: Deng
+    given-names: Yongchun
+  - family-names: Dai
+    given-names: Qiangguo
+  - family-names: Liu
+    given-names: Yumao
+keywords:
+  - industrial anomaly detection
+  - normality modelling
+  - condition monitoring
+  - sensor topology
